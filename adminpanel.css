@@ -58,8 +58,8 @@ header>#avatar {}
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 10px;
     cursor: pointer;
+    font-size: 18px;
 }
 
 #side-bar>a:last-child {
@@ -69,11 +69,11 @@ header>#avatar {}
 }
 
 #side-bar>a:hover {
-    background-color: rgba(134, 177, 255, 0.94);
-}
-
-#side-bar>a:last-child:hover {
-    background-color: rgba(57, 85, 137, 0.94);
+    background-color: rgb(220, 220, 220);
+    font-size: 18px;
+    color: rgba(30, 83, 181, 94%);
+    font-weight: bold;
+    border: 3px solid rgba(30, 83, 181, 94%);
 }
 
 main {
@@ -143,4 +143,12 @@ table {
 
 .cancel{
     color: red
+}
+
+main > h1{
+    color: rgba(30, 83, 181, 94%);
+}
+
+#table-container > h2{
+    margin: 10px 0;
 }

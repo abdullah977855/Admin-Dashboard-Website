@@ -67,7 +67,7 @@ section > form{
 
 section > h2{
     color: rgba(30, 83, 181, 94%);
-    font-size: 28px;
+    font-size: 32px;
 }
 
 section > form > input{
@@ -78,6 +78,7 @@ section > form > input{
     outline: none;
     border: 1px solid rgba(30, 83, 181, 94%);
     border-radius: 8px;
+    font-size: 16px;
 }
 
 #submit{
@@ -85,4 +86,10 @@ section > form > input{
     color: rgb(220, 220, 220);
     font-size: 16px;
     font-weight: bold;
+    cursor: pointer;
+}
+
+#submit:hover{
+    background-color: rgb(220, 220, 220);
+    color: rgba(30, 83, 181, 94%);
 }
